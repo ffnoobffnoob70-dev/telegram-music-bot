@@ -1,0 +1,5 @@
+telethon
+pytgcalls
+yt-dlp
+aiohttp
+aiofiles 
